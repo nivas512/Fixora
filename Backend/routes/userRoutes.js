@@ -5,8 +5,6 @@ const {registerUser, loginUser, getusers} = require("../controller/usercontrolle
 const authmiddleware = require("../middleware/authmiddleware");
 const authorizedrole = require("../middleware/rolemiddleware");
 
-router.post("/register",registerUser);
-router.post("/login",loginUser);
 
 router.get("/getUsers",
     authmiddleware,
