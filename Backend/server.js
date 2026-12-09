@@ -17,7 +17,7 @@ const app = express();
 
 connectDB();
 
-const allowedorigins = ["http://localhost:5174"];
+const allowedorigins = ["http://localhost:5174","https://fixora-tau-ochre.vercel.app"];
 
 const corsOptions = {
     origin: function (origin, callback) {
